@@ -16,6 +16,8 @@ Appli web statique (une seule page, aucun serveur, aucune dépendance) pour plac
 - Le **nom du fichier sans l’extension** est le nom affiché (`Executor.png` donne « Executor »).
 - Pour retirer une image, supprimez le fichier du dépôt.
 - Les noms contenant `Executrix`, `Executor` ou `Home One` sont proposés uniquement dans SHIP 2 et SHIP 1. Les autres images ne le sont que dans les 8 autres zones.
+- Ligne 95 pour la liste des ships
+
 
 ## Comment l’appli trouve les images
 - Sur une adresse `xxx.github.io`, elle lit le contenu du dossier `images/` avec l’API publique de GitHub (limite de 60 requêtes par heure et par adresse IP, largement suffisante).
